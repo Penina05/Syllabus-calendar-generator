@@ -1,0 +1,20 @@
+{
+  "name": "syllabus-calendar-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Upload syllabi, extract deadlines with AI, and export to calendar",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "npm run dev --workspace=server",
+    "dev:client": "npm run dev --workspace=client",
+    "build": "npm run build --workspace=client && npm run build --workspace=server",
+    "start": "npm run start --workspace=server"
+  },
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
